@@ -6,13 +6,13 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link href="dist/output.css" rel="stylesheet" />
-  <title>Wira Dhana Putra | Data & AI Portfolio</title>
+  <title>Wira Dhana Putra | Data &amp; AI Portfolio</title>
 </head>
 
-<body>
+<body class="overflow-x-hidden bg-white text-slate-700">
   <!-- Header Start -->
-  <header class="bg-transparent left-0 w-full top-0 sticky z-50 shadow-md border-b">
-    <div class="relative z-20 border-b bg-white">
+  <header class="bg-transparent left-0 w-full top-0 sticky z-50 shadow-sm border-b border-slate-200">
+    <div class="relative z-20 bg-white">
       <div class="px-6 md:px-12 lg:container lg:mx-auto lg:px-6 lg:py-4">
         <div class="flex items-center justify-between">
           <div class="relative z-20">
@@ -32,7 +32,7 @@
             <nav id="site-navigation" aria-label="Primary navigation"
               class="font-semibold peer-checked:translate-x-0 fixed inset-0 w-[calc(100%-4.5rem)] translate-x-[-100%] bg-white border-r shadow-xl transition duration-300 lg:border-r-0 lg:w-auto lg:static lg:shadow-none lg:translate-x-0">
               <div class="flex flex-col h-full justify-between lg:items-center lg:flex-row">
-                <ul class="px-6 pt-32 text-gray-700 space-y-8 md:px-12 lg:space-y-0 lg:flex lg:space-x-8 lg:pt-0">
+                <ul class="px-6 pt-32 text-gray-700 space-y-8 md:px-12 lg:space-y-0 lg:flex lg:items-center lg:space-x-8 lg:pt-0">
                   <li>
                     <a href="#work"
                       class="group relative before:absolute before:inset-x-0 before:bottom-0 before:h-2 before:origin-right before:scale-x-0 before:bg-cyan-100 before:transition before:duration-200 hover:before:origin-left hover:before:scale-x-100">
@@ -81,63 +81,23 @@
 
   <!-- Hero Section Star -->
   <section id="home" class="pt-0 bg-cover">
-    <style>
-      .writer {
-        /* font-family: Inter, monospace; */
-        display: inline-block;
-      }
-
-      .writer-text {
-        display: inline-block;
-        overflow: hidden;
-        letter-spacing: 2px;
-        animation: typing 3s steps(30, end), blink 0.75s step-end infinite;
-        white-space: nowrap;
-        /* font-size: 30px; */
-        /* font-weight: 700; */
-        border-right: 4px solid orange;
-        box-sizing: border-box;
-      }
-
-      @keyframes typing {
-        from {
-          width: 0%;
-        }
-
-        to {
-          width: 100%;
-        }
-      }
-
-      @keyframes blink {
-
-        from,
-        to {
-          border-color: transparent;
-        }
-
-        50% {
-          border-color: orange;
-        }
-      }
-    </style>
-    <div class="w-full bg-center bg-bghome bg-fixed bg-cover">
-      <div class="flex items-center justify-center w-full h-full bg-gray-900 bg-opacity-50 py-40">
-        <div class="text-center">
-          <p class="text-gray-200 text-lg font-semibold uppercase tracking-wider">Wira Dhana Putra — Data &amp; AI Portfolio</p>
-          <h1 class="mt-4 mb-4 text-4xl lg:text-4xl md:text-3xl font-bold text-gray-100">
+    <div class="w-full bg-center bg-bghome bg-cover md:bg-fixed">
+      <div class="flex items-center justify-center w-full bg-gray-900 bg-opacity-60 py-24 sm:py-32 lg:py-40">
+        <div class="w-full px-4 text-center">
+          <p class="text-gray-200 text-sm sm:text-base font-semibold uppercase tracking-wider">Wira Dhana Putra — Data &amp; AI Portfolio</p>
+          <h1 class="max-w-4xl mx-auto mt-5 mb-5 text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-100">
             Building practical data workflows, machine learning projects, and AI-assisted applications.
           </h1>
-          <p class="max-w-3xl mx-auto mb-10 px-6 text-lg text-gray-200 leading-relaxed">
+          <p class="max-w-3xl mx-auto mb-8 text-base sm:text-lg text-gray-200 leading-relaxed">
             I turn messy data and unclear business problems into structured analysis, reproducible workflows, and
             deployed portfolio projects—with clear validation, transparent assumptions, and honest limitations.
           </p>
-          <div class="flex flex-wrap justify-center gap-4">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap justify-center gap-3 sm:gap-4 px-4">
             <a href="#work"
-              class="text-white font-semibold bg-teal-500 px-6 py-3 rounded-full hover:bg-teal-600 transition-all duration-300">View
+              class="inline-flex w-full sm:w-auto items-center justify-center text-white font-semibold bg-teal-500 px-6 py-3 rounded-full hover:bg-teal-600 transition-all duration-300">View
               Featured Projects</a>
             <a href="#contact"
-              class="text-white font-semibold border border-white px-6 py-3 rounded-full hover:bg-white hover:text-slate-800 transition-all duration-300">Contact
+              class="inline-flex w-full sm:w-auto items-center justify-center text-white font-semibold border border-white px-6 py-3 rounded-full hover:bg-white hover:text-slate-800 transition-all duration-300">Contact
               Me</a>
           </div>
         </div>
@@ -147,21 +107,21 @@
   <!-- Hero Section End -->
 
   <!-- Featured Projects Section Start -->
-  <section id="work" class="pt-24 pb-32 bg-[#DDBC95]">
+  <section id="work" class="py-20 sm:py-24 lg:py-28 bg-[#DDBC95]">
     <div class="container">
       <div class="w-full px-4 justify-center items-center">
-        <div class="max-w-xl mx-auto text-center mb-16">
-          <h2 class="font-semibold text-4xl text-white uppercase mb-2">Featured Projects</h2>
-          <p class="font-normal text-xl mb-10 text-slate-700">Selected work across analytics, data engineering, machine learning, and AI</p>
+        <div class="max-w-2xl mx-auto text-center mb-12 sm:mb-16">
+          <h2 class="font-semibold text-3xl sm:text-4xl text-white uppercase mb-3">Featured Projects</h2>
+          <p class="font-normal text-base sm:text-lg text-slate-700">Selected work across analytics, data engineering, machine learning, and AI</p>
         </div>
-        <div class="flex flex-wrap justify-center items-stretch xl:w-10/12 xl:mx-auto gap-y-2">
+        <div class="flex flex-col items-center xl:w-10/12 xl:mx-auto gap-8">
           <!-- Start DataSentry AI -->
-          <article class="relative flex w-full max-w-[48rem] flex-col md:flex-row rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mb-8">
+          <article class="group relative flex w-full max-w-[48rem] flex-col md:flex-row overflow-hidden rounded-xl bg-white text-gray-700 shadow-md">
             <div
-              class="relative w-full md:w-2/5 shrink-0 overflow-hidden rounded-xl md:rounded-r-none bg-slate-100 bg-clip-border text-slate-700 flex items-center justify-center min-h-48">
+              class="relative w-full md:w-2/5 shrink-0 overflow-hidden bg-slate-100 text-slate-700 flex items-center justify-center min-h-48">
               <span class="px-6 text-center font-semibold">DataSentry AI Preview</span>
             </div>
-            <div class="p-6">
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
               <div class="flex flex-wrap gap-2 mb-4">
                 <div
                   class="rounded-full bg-cyan-600 py-0.5 px-2 border border-transparent text-xs text-white transition-all shadow-sm text-center">
@@ -180,17 +140,17 @@
                 DataSentry AI
               </h3>
               <p class="mb-2 text-sm font-semibold text-teal-700">Flagship AI/Data Quality Project</p>
-              <p class="mb-4 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-2 hover:line-clamp-none">
+              <p class="mb-5 flex-1 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-3 group-hover:line-clamp-none">
                 A Gemini-powered data quality copilot that combines a deterministic Python audit engine with read-only
                 AI tool calling to help users inspect CSV datasets, calculate data quality scores, identify issues, and
                 understand remediation priorities through a Streamlit interface.
               </p>
-              <div class="flex flex-wrap gap-4">
+              <div class="flex flex-wrap gap-3 mt-auto">
                 <a href="https://datasentry-ai.streamlit.app"
                   class="text-white font-semibold text-sm bg-teal-500 px-4 py-2 rounded-full hover:bg-teal-600 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Live Demo</a>
                 <a href="https://github.com/wiradp/datasentry-ai"
-                  class="text-slate-800 font-semibold text-sm hover:underline flex items-center px-4"
+                  class="inline-flex items-center justify-center text-slate-700 font-semibold text-sm border border-slate-300 px-4 py-2 rounded-full hover:border-teal-600 hover:text-teal-700 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Repository</a>
               </div>
             </div>
@@ -198,12 +158,12 @@
           <!-- End DataSentry AI -->
 
           <!-- Start Web Scrape Laptop Analytics -->
-          <article class="relative flex w-full max-w-[48rem] flex-col md:flex-row rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mb-8">
+          <article class="group relative flex w-full max-w-[48rem] flex-col md:flex-row overflow-hidden rounded-xl bg-white text-gray-700 shadow-md">
             <div
-              class="relative w-full md:w-2/5 shrink-0 overflow-hidden rounded-xl md:rounded-r-none bg-slate-100 bg-clip-border text-slate-700 flex items-center justify-center min-h-48">
+              class="relative w-full md:w-2/5 shrink-0 overflow-hidden bg-slate-100 text-slate-700 flex items-center justify-center min-h-48">
               <span class="px-6 text-center font-semibold">Laptop Analytics Preview</span>
             </div>
-            <div class="p-6">
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
               <div class="flex flex-wrap gap-2 mb-4">
                 <div
                   class="rounded-full bg-cyan-600 py-0.5 px-2 border border-transparent text-xs text-white transition-all shadow-sm text-center">
@@ -222,20 +182,20 @@
                 Web Scrape Laptop Analytics
               </h3>
               <p class="mb-2 text-sm font-semibold text-teal-700">Analytics &amp; Data Engineering Project</p>
-              <p class="mb-4 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-2 hover:line-clamp-none">
+              <p class="mb-5 flex-1 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-3 group-hover:line-clamp-none">
                 An automated laptop market data pipeline that scrapes marketplace listings, cleans messy product
                 specifications, tracks price changes with SCD Type 2 logic in SQLite, syncs processed data to
                 Supabase/PostgreSQL on a schedule, and serves insights through a Streamlit dashboard.
               </p>
-              <div class="flex flex-wrap gap-4">
+              <div class="flex flex-wrap gap-3 mt-auto">
                 <a href="https://web-scrape-dashboard.streamlit.app"
                   class="text-white font-semibold text-sm bg-teal-500 px-4 py-2 rounded-full hover:bg-teal-600 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Live Demo</a>
                 <a href="https://github.com/wiradp/web-scrape"
-                  class="text-slate-800 font-semibold text-sm hover:underline flex items-center px-4"
+                  class="inline-flex items-center justify-center text-slate-700 font-semibold text-sm border border-slate-300 px-4 py-2 rounded-full hover:border-teal-600 hover:text-teal-700 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Repository</a>
                 <a href="https://medium.com/@wiradp/engineering-a-robust-data-pipeline-to-track-laptop-prices-in-real-time-643bffe0e65a"
-                  class="text-slate-800 font-semibold text-sm hover:underline flex items-center px-4"
+                  class="inline-flex items-center justify-center text-slate-700 font-semibold text-sm border border-slate-300 px-4 py-2 rounded-full hover:border-teal-600 hover:text-teal-700 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Case Study</a>
               </div>
             </div>
@@ -243,13 +203,13 @@
           <!-- End Web Scrape Laptop Analytics -->
 
           <!-- Start CekFakta AI -->
-          <article class="relative flex w-full max-w-[48rem] flex-col md:flex-row rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mb-8 h-full">
+          <article class="group relative flex w-full max-w-[48rem] flex-col md:flex-row overflow-hidden rounded-xl bg-white text-gray-700 shadow-md">
             <div
-              class="relative w-full md:w-2/5 shrink-0 overflow-hidden rounded-xl md:rounded-r-none bg-white bg-clip-border text-gray-700">
+              class="relative w-full md:w-2/5 shrink-0 overflow-hidden bg-slate-100 text-gray-700">
               <img src="dist/img/hoax.png" alt="CekFakta AI interface preview"
                 class="h-48 md:h-full w-full object-cover hover:scale-110 transition-all duration-500" />
             </div>
-            <div class="p-6">
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
               <div class="flex flex-wrap gap-2 mb-4">
                 <div
                   class="rounded-full bg-cyan-600 py-0.5 px-2 border border-transparent text-xs text-white transition-all shadow-sm text-center">
@@ -268,17 +228,17 @@
                 CekFakta AI
               </h3>
               <p class="mb-2 text-sm font-semibold text-teal-700">Supporting AI Application</p>
-              <p class="mb-4 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-2 hover:line-clamp-none">
+              <p class="mb-5 flex-1 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-3 group-hover:line-clamp-none">
                 A multilingual, Gemini-powered message risk analyzer for suspicious text. It flags potential scams,
                 hoaxes, and online gambling promotions while presenting AI-generated explanations as advisory signals
                 that do not replace independent source verification.
               </p>
-              <div class="flex flex-wrap gap-4">
+              <div class="flex flex-wrap gap-3 mt-auto">
                 <a href="https://wiradp.github.io/chatbot-ai/"
                   class="text-white font-semibold text-sm bg-teal-500 px-4 py-2 rounded-full hover:bg-teal-600 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Live Demo</a>
                 <a href="https://medium.com/@wiradp/chatbot-ai-azure-detecting-scams-hoaxes-gambling-promotions-8b2901293ccb"
-                  class="text-slate-800 font-semibold text-sm hover:underline flex items-center px-4"
+                  class="inline-flex items-center justify-center text-slate-700 font-semibold text-sm border border-slate-300 px-4 py-2 rounded-full hover:border-teal-600 hover:text-teal-700 transition-all duration-300"
                   target="_blank" rel="noopener noreferrer">Case Study</a>
               </div>
             </div>
@@ -287,15 +247,15 @@
 
           <!-- Start Sales Conversion -->
           <article
-            class="relative flex w-full max-w-[48rem] flex-col md:flex-row rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mb-8">
+            class="group relative flex w-full max-w-[48rem] flex-col md:flex-row overflow-hidden rounded-xl bg-white text-gray-700 shadow-md">
             <!-- Bagian gambar -->
             <div
-              class="relative w-full md:w-2/5 shrink-0 overflow-hidden rounded-xl md:rounded-r-none bg-white bg-clip-border text-gray-700">
+              class="relative w-full md:w-2/5 shrink-0 overflow-hidden bg-slate-100 text-gray-700">
               <img src="dist/img/sales_conversion.png" alt="Sales Conversion dashboard preview"
                 class="h-48 md:h-full w-full object-cover hover:scale-110 transition-all duration-500" />
             </div>
             <!-- Bagian konten -->
-            <div class="p-6">
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
               <div class="flex flex-wrap gap-2 mb-4">
                 <!-- #DataScience -->
                 <div
@@ -315,22 +275,15 @@
               </h3>
               <p class="mb-2 text-sm font-semibold text-teal-700">Business Analytics &amp; Statistics Case Study</p>
               <p
-                class="mb-4 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-2 hover:line-clamp-none">
+                class="mb-5 flex-1 block font-sans text-base font-normal leading-relaxed text-gray-700 antialiased line-clamp-3 group-hover:line-clamp-none">
                 A business analytics case study using funnel analysis, segmentation, regression, and comparative
                 hypothesis testing to evaluate campaign performance and identify cost-efficiency patterns across
                 observed audience groups. Findings are associative and do not claim randomized or causal impact.
               </p>
-              <div>
+              <div class="flex flex-wrap gap-3 mt-auto">
                 <a href="https://medium.com/@wiradp/data-driven-campaign-strategy-optimizing-funnel-conversion-and-targeting-for-maximum-roi-816fc1495810"
-                  class="text-slate-800 font-semibold text-sm hover:underline flex items-center" target="_blank"
-                  rel="noopener noreferrer">
-                  Learn More
-                  <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                      d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
-                </a>
+                  class="inline-flex items-center justify-center text-slate-700 font-semibold text-sm border border-slate-300 px-4 py-2 rounded-full hover:border-teal-600 hover:text-teal-700 transition-all duration-300"
+                  target="_blank" rel="noopener noreferrer">Case Study</a>
               </div>
             </div>
           </article>
@@ -342,37 +295,37 @@
   <!-- Featured Projects Section End -->
 
   <!-- Technical Capabilities Section Start -->
-  <section id="skills" class="pt-32 pb-28">
+  <section id="skills" class="py-20 sm:py-24 lg:py-28">
     <div class="container">
       <div class="w-full">
-        <h2 class="text-center font-bold text-slate-700 px-4 mx-auto text-3xl mt-10 mb-3">Technical Capabilities</h2>
+        <h2 class="text-center font-bold text-slate-800 px-4 mx-auto text-3xl sm:text-4xl mb-3">Technical Capabilities</h2>
         <p class="text-center text-slate-600 px-4 mx-auto mb-10 max-w-3xl">Capabilities demonstrated through portfolio projects and prior business experience.</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 lg:w-10/12 lg:mx-auto">
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 px-4 lg:w-10/12 lg:mx-auto">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">Data Analytics</h3>
             <p class="text-slate-700 leading-relaxed">Exploratory analysis, funnel analysis, segmentation, regression, hypothesis testing, and business-focused interpretation.</p>
           </article>
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">Data Engineering</h3>
             <p class="text-slate-700 leading-relaxed">Web scraping, ETL workflows, SQLite, Supabase/PostgreSQL, scheduled automation, and SCD Type 2 historical tracking.</p>
           </article>
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">Machine Learning</h3>
             <p class="text-slate-700 leading-relaxed">Feature preparation, supervised modeling, evaluation, error analysis, and reproducible experiment workflows.</p>
           </article>
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">AI Engineering</h3>
             <p class="text-slate-700 leading-relaxed">Gemini API integration, read-only tool-calling architecture, AI-assisted classification, and Streamlit-based AI interfaces.</p>
           </article>
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">Data Quality &amp; Governance</h3>
             <p class="text-slate-700 leading-relaxed">Deterministic data checks, quality scoring, issue prioritization, readiness assessment, and limitation-aware reporting.</p>
           </article>
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">Visualization &amp; BI</h3>
             <p class="text-slate-700 leading-relaxed">Streamlit dashboards, Power BI, Tableau, Excel, and clear communication of analytical findings.</p>
           </article>
-          <article class="rounded-xl border border-slate-200 p-6 shadow-sm">
+          <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800 mb-2">Deployment &amp; Software Engineering</h3>
             <p class="text-slate-700 leading-relaxed">Python application structure, Git/GitHub workflows, automated validation, scheduled jobs, and deployed demos.</p>
           </article>
@@ -384,9 +337,9 @@
   <!-- Technical Capabilities Section End -->
 
   <!-- Experience Section Start -->
-  <section id="experience" class="pt-32 pb-28">
+  <section id="experience" class="py-20 sm:py-24 lg:py-28 bg-slate-50">
     <div class="container">
-      <div class="w-full px-4 lg:w-2/3 lg:mx-auto">
+      <div class="w-full max-w-3xl px-4 mx-auto">
         <h2 class="font-bold text-black uppercase mb-3 text-3xl lg:text-4xl">Experience</h2>
         <p class="font-normal text-base text-slate-700 leading-relaxed lg:text-xl">
           Before moving deeper into Data and AI, I worked closely with operations, inventory control, reporting, and
@@ -402,24 +355,24 @@
   <!-- Experience Section End -->
 
   <!-- Selected Writing Section Start -->
-  <section id="writing" class="pt-32 pb-28 bg-[#DDBC95]">
+  <section id="writing" class="py-20 sm:py-24 lg:py-28 bg-[#DDBC95]">
     <div class="container">
       <div class="w-full px-4 lg:w-2/3 lg:mx-auto">
         <h2 class="font-bold text-white uppercase mb-3 text-3xl lg:text-4xl">Selected Writing</h2>
         <div class="space-y-6 mt-8">
-          <article class="bg-white rounded-xl p-6 shadow-md">
+          <article class="bg-white rounded-xl border border-white p-5 sm:p-6 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800">Engineering a Robust Laptop Data Pipeline</h3>
             <p class="mt-2 text-slate-700">Article about an automated laptop price pipeline with scheduled refresh, historical tracking, and dashboard deployment.</p>
             <a href="https://medium.com/@wiradp/engineering-a-robust-data-pipeline-to-track-laptop-prices-in-real-time-643bffe0e65a"
               class="inline-block mt-3 text-teal-700 font-semibold hover:underline" target="_blank" rel="noopener noreferrer">Read on Medium</a>
           </article>
-          <article class="bg-white rounded-xl p-6 shadow-md">
+          <article class="bg-white rounded-xl border border-white p-5 sm:p-6 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800">CekFakta AI: Detecting Scams, Hoaxes, and Gambling Promotions</h3>
             <p class="mt-2 text-slate-700">Article about building an AI-assisted multilingual message risk analyzer and presenting its outputs with appropriate limitations.</p>
             <a href="https://medium.com/@wiradp/chatbot-ai-azure-detecting-scams-hoaxes-gambling-promotions-8b2901293ccb"
               class="inline-block mt-3 text-teal-700 font-semibold hover:underline" target="_blank" rel="noopener noreferrer">Read on Medium</a>
           </article>
-          <article class="bg-white rounded-xl p-6 shadow-md">
+          <article class="bg-white rounded-xl border border-white p-5 sm:p-6 shadow-sm">
             <h3 class="font-semibold text-xl text-slate-800">Data-Driven Campaign Strategy and Funnel Analysis</h3>
             <p class="mt-2 text-slate-700">Case study on funnel performance, audience segmentation, statistical comparison, and cost-efficiency patterns in observed groups.</p>
             <a href="https://medium.com/@wiradp/data-driven-campaign-strategy-optimizing-funnel-conversion-and-targeting-for-maximum-roi-816fc1495810"
@@ -432,18 +385,18 @@
   <!-- Selected Writing Section End -->
 
   <!-- About Section Star -->
-  <section id="about" class="pt-32 pb-28">
+  <section id="about" class="py-20 sm:py-24 lg:py-28">
     <div class="container">
-      <div class="flex flex-wrap w-full mx-auto items-center lg:w-2/3 lg:mx-auto">
+      <div class="flex flex-wrap w-full max-w-5xl mx-auto items-center gap-y-10">
         <div class="w-full self-center px-4 lg:w-1/2">
-          <h1 class="font-bold text-black uppercase mt-4 mb-3 sm:text-2xl md:text-3xl lg:text-4xl">
+          <h2 class="font-bold text-black uppercase mb-3 text-3xl lg:text-4xl">
             About Me
-          </h1>
-          <h2 class="font-bold text-slate-800 mb-2 max-w-md sm:text-xl md:text-2xl lg:text-3xl">
-            Combining Business Experience with Technical Execution
           </h2>
+          <h3 class="font-bold text-slate-800 mb-3 max-w-md text-xl md:text-2xl lg:text-3xl">
+            Combining Business Experience with Technical Execution
+          </h3>
           <p
-            class="font-normal text-base mb-10 text-slate-700 leading-relaxed max-w-md sm:text-xl sm:mt-4 md:text-xl lg:text-xl">
+            class="font-normal text-base mb-8 text-slate-700 leading-relaxed max-w-md sm:text-lg">
             I combine business experience with technical execution across Data and AI. I turn unclear problems into
             structured analysis and messy data into workflows that are easier to understand, test, and improve.
             <br /><br />
@@ -452,11 +405,12 @@
             and honest limitations.
           </p>
           <a href="https://www.linkedin.com/in/wira-dhana-putra/" target="_blank" title="Linkedin"
-            class="text-base text-center uppercase text-white font-semibold bg-teal-500 px-8 py-3 rounded-full lg:w-2/3 hover:shadow-lg hover:opacity-80 transition duration-300 ease-in-out">Connect on LinkedIn</a>
-          <h1 class=" font-bold text-slate-700 mx-auto text-xl mt-10 mb-3 md:text-xl lg:text-2xl xl:text-3xl">
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center text-base text-center uppercase text-white font-semibold bg-teal-500 px-7 py-3 rounded-full hover:bg-teal-600 transition duration-300">Connect on LinkedIn</a>
+          <h3 class="font-bold text-slate-700 mx-auto text-xl mt-10 mb-3">
             Let's make friends
-          </h1>
-          <div class="w-full flex flex-wrap justify-items-start"><a href="https://www.instagram.com/wira.depe/"
+          </h3>
+          <div class="w-full flex flex-wrap -ml-3"><a href="https://www.instagram.com/wira.depe/"
               target="_blank" aria-label="Visit my Instagram profile"
               class="w-9 h-9 m-3 rounded-full flex justify-center items-center border border-slate-400 text-slate-400 hover:border-teal-700 hover:bg-teal-500 hover:text-white">
               <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -498,9 +452,9 @@
 
         </div>
         <div class="w-full self-center px-4 lg:w-1/2">
-          <div class="mt-10 lg:mt-10">
+          <div class="lg:ml-8">
             <img src="dist/img/about-wira-bg5.png" alt="Wira Dhana Putra"
-              class="rounded-2xl border border-slate-200 shadow-md bg-white p-2 max-w-xs mx-auto my-auto" />
+              class="block w-full max-w-xs rounded-2xl border border-slate-200 shadow-md bg-white p-2 mx-auto" />
           </div>
         </div>
       </div>
@@ -509,18 +463,18 @@
   <!-- About Section End -->
 
   <!-- Contact Section Start -->
-  <section id="contact" class="min-h-screen pt-32 pb-28 sm:min-h-0">
+  <section id="contact" class="py-20 sm:py-24 lg:py-28 bg-slate-50">
     <div class="container">
       <div class="w-full px-4 text-center lg:w-2/3 lg:mx-auto">
         <h2 class="font-bold text-black uppercase mb-3 text-3xl lg:text-4xl">Contact</h2>
         <p class="font-normal text-base text-slate-700 leading-relaxed lg:text-xl">
           For professional opportunities and collaboration, connect through email or the profiles below.
         </p>
-        <div class="flex flex-wrap justify-center gap-4 mt-8">
-          <a href="mailto:wiradp@gmail.com" class="text-white font-semibold bg-teal-500 px-6 py-3 rounded-full hover:bg-teal-600">Email</a>
-          <a href="https://www.linkedin.com/in/wira-dhana-putra/" class="text-slate-800 font-semibold px-6 py-3 hover:underline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com/wiradp" class="text-slate-800 font-semibold px-6 py-3 hover:underline" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://medium.com/@wiradp" class="text-slate-800 font-semibold px-6 py-3 hover:underline" target="_blank" rel="noopener noreferrer">Medium</a>
+        <div class="flex flex-col sm:flex-row sm:flex-wrap justify-center gap-3 mt-8">
+          <a href="mailto:wiradp@gmail.com" class="inline-flex w-full sm:w-auto items-center justify-center text-white font-semibold bg-teal-500 px-6 py-3 rounded-full hover:bg-teal-600 transition duration-300">Email</a>
+          <a href="https://www.linkedin.com/in/wira-dhana-putra/" class="inline-flex w-full sm:w-auto items-center justify-center text-slate-700 font-semibold border border-slate-300 px-6 py-3 rounded-full hover:border-teal-600 hover:text-teal-700 transition duration-300" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/wiradp" class="inline-flex w-full sm:w-auto items-center justify-center text-slate-700 font-semibold border border-slate-300 px-6 py-3 rounded-full hover:border-teal-600 hover:text-teal-700 transition duration-300" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://medium.com/@wiradp" class="inline-flex w-full sm:w-auto items-center justify-center text-slate-700 font-semibold border border-slate-300 px-6 py-3 rounded-full hover:border-teal-600 hover:text-teal-700 transition duration-300" target="_blank" rel="noopener noreferrer">Medium</a>
         </div>
       </div>
     </div>
@@ -530,13 +484,13 @@
   <!-- Footer Start -->
   <footer>
     <div class="bg-gray-900">
-      <div class="w-full lg:w-2/3 lg:mx-auto px-8 pt-2 pb-4">
-        <div class="flex justify-between">
+      <div class="w-full lg:w-2/3 lg:mx-auto px-6 sm:px-8 pt-4 pb-5">
+        <div class="flex flex-col sm:flex-row gap-8 sm:justify-between">
           <div class="font-medium">
             <img src="dist/img/wira-high-resolution-logo-transparent.png" alt="logo-wira" width="70"
               class="pt-4 mb-4" />
             <h3 class="font-semibold text-white text-lg mb-1">Contact Me:</h3>
-            <p class="text-white">wiradp@gmail.com</p>
+            <p class="text-white break-words">wiradp@gmail.com</p>
           </div>
           <div class="my-auto">
             <!-- <h3 class="font-semibold text-xl text-white mb-5">Link</h3> -->
@@ -569,7 +523,7 @@
   <!-- Back To Top -->
   <div>
     <button id="to-top-button" type="button" title="Go To Top"
-      class="hidden fixed z-50 bottom-3 right-3 border-0 border-white w-10 h-10 rounded-full drop-shadow-md bg-teal-500 text-slate-800 text-2xl font-bold hover:border-2 hover:border-slate-500 hover:bg-teal-600 hover:text-white sm:bottom-4 sm:right-4 sm:w-12 sm:h-12 sm:text-3xl lg:bottom-8 lg:right-8 lg:w-14 lg:h-14 lg:text-4xl">
+      class="hidden fixed z-50 bottom-4 right-4 border-0 border-white w-11 h-11 rounded-full drop-shadow-md bg-teal-500 text-slate-800 text-2xl font-bold hover:border-2 hover:border-slate-500 hover:bg-teal-600 hover:text-white sm:w-12 sm:h-12 sm:text-3xl lg:bottom-6 lg:right-6 lg:w-14 lg:h-14 lg:text-4xl">
       &#8679;
     </button>
 
