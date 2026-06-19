@@ -2,6 +2,7 @@
 module.exports = {
   content: [
     "./index.html",
+    "./static/js/**/*.js",
     "./node_modules/flowbite/**/*.js",
     "./*.html",
     // Pindai semua file HTML dan JS di dalam folder chatbot-ai
