@@ -62,9 +62,44 @@ document.addEventListener("DOMContentLoaded", () => {
     results.classList.add("hidden");
   }
 
+  // function showResults(data) {
+  //   // Tampilkan kategori
+  //   const categoryBadge = document.getElementById("categoryBadge");
+  //   if (data.category) {
+  //     let color = "bg-gray-200 text-gray-800";
+  //     if (data.category === "Hoax") color = "bg-yellow-200 text-yellow-800";
+  //     if (data.category === "Scam") color = "bg-red-200 text-red-800";
+  //     if (data.category === "Online Gambling" || data.category === "Gambling")
+  //       color = "bg-red-200 text-red-800";
+  //     if (data.category === "Safe") color = "bg-green-200 text-green-800";
+  //     categoryBadge.innerHTML = `<span class="inline-block px-3 py-1 rounded-full font-semibold ${color}">${data.category}</span>`;
+  //     console.log("categoryBadge.innerHTML:", categoryBadge.innerHTML);
+  //     categoryBadge.classList.remove("hidden");
+  //   } else {
+  //     categoryBadge.innerHTML = "";
+  //     categoryBadge.classList.add("hidden");
+  //   }
+
+  //   // Set other fields
+  //   explanation.textContent = data.explanation || "No explanation provided.";
+  //   confidence.textContent = data.confidence || "N/A";
+  //   sentiment.textContent = data.sentiment || "N/A";
+
+  //   // Set Risk Indicators
+  //   if (data.risk_indicators && data.risk_indicators.length > 0) {
+  //     indicators.innerHTML = data.risk_indicators
+  //       .map((item) => `<li>${item}</li>`)
+  //       .join("");
+  //     indicatorsSection.classList.remove("hidden");
+  //   } else {
+  //     indicatorsSection.classList.add("hidden");
+  //   }
+
   function showResults(data) {
-    // Tampilkan kategori
+    // Fix 4: build the category badge and the list with textContent,
+    // so text from the model is never interpreted as HTML.
     const categoryBadge = document.getElementById("categoryBadge");
+    categoryBadge.textContent = "";
     if (data.category) {
       let color = "bg-gray-200 text-gray-800";
       if (data.category === "Hoax") color = "bg-yellow-200 text-yellow-800";
@@ -72,11 +107,12 @@ document.addEventListener("DOMContentLoaded", () => {
       if (data.category === "Online Gambling" || data.category === "Gambling")
         color = "bg-red-200 text-red-800";
       if (data.category === "Safe") color = "bg-green-200 text-green-800";
-      categoryBadge.innerHTML = `<span class="inline-block px-3 py-1 rounded-full font-semibold ${color}">${data.category}</span>`;
-      console.log("categoryBadge.innerHTML:", categoryBadge.innerHTML);
+      const badge = document.createElement("span");
+      badge.className = `inline-block px-3 py-1 rounded-full font-semibold ${color}`;
+      badge.textContent = String(data.category);
+      categoryBadge.appendChild(badge);
       categoryBadge.classList.remove("hidden");
     } else {
-      categoryBadge.innerHTML = "";
       categoryBadge.classList.add("hidden");
     }
 
@@ -86,10 +122,13 @@ document.addEventListener("DOMContentLoaded", () => {
     sentiment.textContent = data.sentiment || "N/A";
 
     // Set Risk Indicators
-    if (data.risk_indicators && data.risk_indicators.length > 0) {
-      indicators.innerHTML = data.risk_indicators
-        .map((item) => `<li>${item}</li>`)
-        .join("");
+    indicators.textContent = "";
+    if (Array.isArray(data.risk_indicators) && data.risk_indicators.length > 0) {
+      data.risk_indicators.forEach((item) => {
+        const li = document.createElement("li");
+        li.textContent = String(item);
+        indicators.appendChild(li);
+      });
       indicatorsSection.classList.remove("hidden");
     } else {
       indicatorsSection.classList.add("hidden");
