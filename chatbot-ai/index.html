@@ -84,7 +84,15 @@
                 </div>
             </div>
         </div>
-
+        <!-- Disclaimer -->
+        <div class="bg-blue-50/60 rounded-xl p-4 sm:p-2 mb-8 text-sm text-gray-700">
+            <p><span class="font-semibold">This is a pattern check, not proof.</span>
+                Do not rely on it before sending money or personal data. "Hoax" means the text looks like a known
+                type of misinformation; nothing is fact-checked.</p>
+            <p class="mt-2"><span class="font-semibold">Privacy:</span> your text is sent to the Google Gemini API.
+                On the free tier, Google may use prompts to improve its products and humans may review them.
+                Do not paste private information.</p>
+        </div>
         <!-- Loading -->
         <div id="loading"
             class="hidden opacity-0 transition-opacity duration-500 ease-in-out bg-white/90 rounded-2xl shadow-lg p-8 sm:p-4 text-center border border-blue-100">
@@ -124,11 +132,11 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="bg-blue-50/60 rounded-xl p-4 sm:p-2">
-                        <h3 class="font-medium text-blue-800 mb-2">Confidence Level:</h3>
+                        <h3 class="font-medium text-blue-800 mb-2">Model's self-rated confidence (not calibrated):</h3>
                         <span id="confidence" class="text-xl sm:text-base font-semibold"></span>
                     </div>
                     <div class="bg-blue-50/60 rounded-xl p-4 sm:p-2">
-                        <h3 class="font-medium text-blue-800 mb-2">Sentiment Analysis:</h3>
+                        <h3 class="font-medium text-blue-800 mb-2">Tone of the text (not a risk score):</h3>
                         <span id="sentiment" class="text-xl sm:text-base font-semibold"></span>
                     </div>
                 </div>
@@ -157,7 +165,7 @@
     <footer class="bg-white/80 border-t mt-12 shadow-inner">
         <div class="max-w-3xl mx-auto px-4 py-6 sm:px-2 sm:py-4 text-center text-gray-600 text-base sm:text-sm">
             <p>
-                <span class="font-semibold text-blue-700">&copy;2025 Powered by Microsoft Azure AI</span> &bull;
+                <span class="font-semibold text-blue-700">&copy;2026 Built with the Google Gemini API</span> &bull;
                 Created for education and digital literacy
             </p>
         </div>
